@@ -38,7 +38,13 @@ ORG_JSONLD = '''<script type="application/ld+json">
     { "@type": "City", "name": "Cicero" },
     { "@type": "AdministrativeArea", "name": "Onondaga County" },
     { "@type": "AdministrativeArea", "name": "Central New York" },
-    { "@type": "AdministrativeArea", "name": "Upstate New York" }
+    { "@type": "AdministrativeArea", "name": "Upstate New York" },
+    { "@type": "AdministrativeArea", "name": "Western New York" },
+    { "@type": "AdministrativeArea", "name": "Finger Lakes" },
+    { "@type": "AdministrativeArea", "name": "Southern Tier" },
+    { "@type": "AdministrativeArea", "name": "Capital Region" },
+    { "@type": "AdministrativeArea", "name": "North Country" },
+    { "@type": "AdministrativeArea", "name": "Hudson Valley" }
   ],
   "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
@@ -54,11 +60,11 @@ ORG_JSONLD = '''<script type="application/ld+json">
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hotel Management", "url": "https://www.sundhm.com/services.html#hotel-management" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apartments & Multi-Family Management", "url": "https://www.sundhm.com/services.html#apartments" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Airbnb & Short-Term Rental Operations", "url": "https://www.sundhm.com/services.html#str" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Third-Party Property Management", "url": "https://www.sundhm.com/services.html#property-management" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Third-Party Property Management", "url": "https://www.sundhm.com/property-management-upstate-ny.html" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Flipping & Real Estate Development", "url": "https://www.sundhm.com/services.html#flipping" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Banquet & Catering", "url": "https://www.sundhm.com/services.html#banquet" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Restoration Services (PuroClean of Syracuse North)", "url": "https://www.sundhm.com/services.html#restoration" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Receivership & Special Assets", "url": "https://www.sundhm.com/services.html#receivership" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Receivership & Special Assets", "url": "https://www.sundhm.com/receivership-new-york.html" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mortgage Dispute & Workout Guidance", "url": "https://www.sundhm.com/services.html#mortgage-disputes" } }
     ]
   }
@@ -121,6 +127,7 @@ def header(active, hero_overlap=False):
     <nav class="sd-header__nav" aria-label="Primary">
 {link("index.html","Home","home")}
 {link("services.html","Services","services")}
+{link("receivership-new-york.html","Receivership","receivership")}
 {link("case-studies.html","Case Studies","case-studies")}
 {link("careers.html","Careers","careers")}
 {link("contact.html","Contact","contact")}
@@ -146,6 +153,7 @@ def header(active, hero_overlap=False):
   <div class="sd-mobile-nav__links">
     <a href="./index.html">Home</a>
     <a href="./services.html">Services</a>
+    <a href="./receivership-new-york.html">Receivership</a>
     <a href="./case-studies.html">Case Studies</a>
     <a href="./careers.html">Careers</a>
     <a href="./contact.html">Contact</a>
@@ -166,6 +174,9 @@ FOOTER = '''<footer class="sd-footer">
       <nav class="sd-footer__nav" aria-label="Footer">
         <a href="./index.html">Home</a>
         <a href="./services.html">Services</a>
+        <a href="./receivership-new-york.html">Receivership</a>
+        <a href="./property-management-upstate-ny.html">Property Management</a>
+        <a href="./service-areas.html">Service Areas</a>
         <a href="./case-studies.html">Case Studies</a>
         <a href="./careers.html">Careers</a>
         <a href="./contact.html">Contact</a>
@@ -661,6 +672,7 @@ SERVICES_BODY = '''
           <p>Accounts payable, accounts receivable, payroll coordination, and monthly financial reporting. Detailed financial statements, operational reports, and performance analysis give owners clear visibility into revenue trends, expenses, and overall profitability.</p>
           <h4>Legal &amp; Finance</h4>
           <p>Budgeting, forecasting, financial reporting, and operational expense control — plus contract management, regulatory compliance, insurance coordination, and risk management to protect the interests of the property and its ownership group.</p>
+          <p style="margin-top: 16px;"><a href="./property-management-upstate-ny.html" style="color: var(--gold-text); font-weight: 700;">Property management across Upstate NY →</a></p>
         </div>
       </article>
 
@@ -778,7 +790,7 @@ SERVICES_BODY = '''
           <li>Coordinate with counsel, brokers, and special servicers</li>
           <li>Sale, disposition, and turnover support</li>
         </ul>
-        <p style="margin-top: 16px;"><a href="mailto:hello@sundhm.com?subject=Receivership%20Engagement%20Inquiry" style="color: var(--gold-text); font-weight: 700;">Inquire about a receivership engagement →</a></p>
+        <p style="margin-top: 16px;"><a href="./receivership-new-york.html" style="color: var(--gold-text); font-weight: 700;">Full receivership details and county coverage →</a> &nbsp; <a href="./receiver-managing-agent.html" style="color: var(--gold-text); font-weight: 700;">Managing agent for receivers →</a></p>
       </div>
     </article>
 
@@ -1903,6 +1915,8 @@ write_page("accessibility.html",
            "SUNdhm's commitment to digital accessibility and conformance with WCAG 2.1 Level AA.",
            "/accessibility.html", ACCESSIBILITY_BODY, hero_overlap=False, active="")
 
+exec(open(ROOT / "seo_pages.py").read())
+
 # ============ SITEMAP.XML ============
 from datetime import date
 _today = date.today().isoformat()
@@ -1915,6 +1929,11 @@ _sitemap_entries = [
     ("/case-resolution.html",        "0.7", "monthly"),
     ("/case-mixed-use.html",         "0.7", "monthly"),
     ("/case-house-flip.html",        "0.7", "monthly"),
+    ("/receivership-new-york.html",  "0.9", "monthly"),
+    ("/receiver-managing-agent.html","0.8", "monthly"),
+    ("/property-management-upstate-ny.html","0.9", "monthly"),
+    ("/service-areas.html",          "0.7", "monthly"),
+    ("/ny-rent-receivership-guide.html","0.7", "monthly"),
     ("/careers.html",                "0.6", "monthly"),
     ("/contact.html",                "0.7", "monthly"),
     ("/privacy.html",                "0.3", "yearly"),
