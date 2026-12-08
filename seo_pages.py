@@ -266,6 +266,10 @@ PM_BODY = hero(
       <li><strong>Short-term rentals</strong> &mdash; Airbnb and VRBO listings, pricing, guest messaging and cleaning.</li>
       <li><strong>Distressed and transitional assets</strong> &mdash; turnarounds, lender-requested management and <a href="./receivership-new-york.html">court-appointed receivership</a>.</li>
     </ul>
+    <p style="margin-top: 14px;">Every property we manage gets an online tenant portal where residents can report repairs with photos, check their rent balance, download receipts and get building notices. Owners, lenders and courts get clear monthly reporting.</p>
+    <div class="callout" style="margin: 22px 0; padding: 18px 20px; border-left: 4px solid #F39200; background: #f7f8fb; border-radius: 6px;">
+      <strong>Already a SUNdhm tenant?</strong> <a href="https://portal.sundhm.com/tenant">Sign in to the tenant portal</a> to report a repair or check your balance. For emergencies (flooding, no heat, gas smell) call <a href="tel:+13157520155">(315) 752-0155</a>.
+    </div>
 
     <h2 class="serif case-detail__h2">Why owners choose SUNdhm</h2>
     <ul class="spec-list">

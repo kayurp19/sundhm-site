@@ -180,6 +180,7 @@ FOOTER = '''<footer class="sd-footer">
         <a href="./case-studies.html">Case Studies</a>
         <a href="./careers.html">Careers</a>
         <a href="./contact.html">Contact</a>
+        <a href="https://portal.sundhm.com/tenant">Tenant Login</a>
       </nav>
       <div class="sd-footer__meta">
         <span>© <span id="year"></span> SUNdhm. All rights reserved.</span>
