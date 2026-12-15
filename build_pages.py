@@ -11,7 +11,7 @@ ORG_JSONLD = '''<script type="application/ld+json">
   "@id": "https://www.sundhm.com/#organization",
   "name": "SUNdhm",
   "alternateName": "SUNdhm Hospitality & Real Estate",
-  "description": "Hospitality and real estate operator in Central New York. Hotel management, apartments and multi-family, Airbnb and short-term rentals, third-party property management, house flipping, banquet and catering, restoration services, and court-appointed receivership.",
+  "description": "Hospitality and real estate operator in Central New York. Hotel management, apartments and multi-family, Airbnb and short-term rentals, third-party property management, home restoration, banquet and catering, damage restoration services, and court-appointed receivership.",
   "url": "https://www.sundhm.com",
   "logo": "https://www.sundhm.com/assets/images/logo.png",
   "image": "https://www.sundhm.com/assets/images/hero-hotel.jpg",
@@ -61,7 +61,7 @@ ORG_JSONLD = '''<script type="application/ld+json">
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apartments & Multi-Family Management", "url": "https://www.sundhm.com/services.html#apartments" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Airbnb & Short-Term Rental Operations", "url": "https://www.sundhm.com/services.html#str" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Third-Party Property Management", "url": "https://www.sundhm.com/property-management-upstate-ny.html" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Flipping & Real Estate Development", "url": "https://www.sundhm.com/services.html#flipping" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Home Restoration & Real Estate Development", "url": "https://www.sundhm.com/services.html#flipping" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Banquet & Catering", "url": "https://www.sundhm.com/services.html#banquet" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Restoration Services (PuroClean of Syracuse North)", "url": "https://www.sundhm.com/services.html#restoration" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Receivership & Special Assets", "url": "https://www.sundhm.com/receivership-new-york.html" } },
@@ -420,7 +420,7 @@ SERVICES_JSONLD = '''<script type="application/ld+json">
     { "@type": "ListItem", "position": 2, "item": { "@type": "Service", "name": "Apartments & Multi-Family Management", "description": "Long-term rental management — leasing, maintenance, tenant relations, and asset performance for apartments, multifamily, and condos.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Property Management", "areaServed": "Central New York", "url": "https://www.sundhm.com/services.html#apartments" } },
     { "@type": "ListItem", "position": 3, "item": { "@type": "Service", "name": "Airbnb & Short-Term Rental Operations", "description": "Listing setup and optimization, dynamic pricing, channel management, guest support, cleaning coordination, and revenue reporting.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Short-Term Rental Management", "areaServed": "Central New York", "url": "https://www.sundhm.com/services.html#str" } },
     { "@type": "ListItem", "position": 4, "item": { "@type": "Service", "name": "Third-Party Property Management", "description": "Full-service third-party management for hotels, multi-family, mixed-use, and commercial — transparent monthly reporting and a single point of contact.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Property Management", "areaServed": "Central New York", "url": "https://www.sundhm.com/services.html#property-management" } },
-    { "@type": "ListItem", "position": 5, "item": { "@type": "Service", "name": "House Flipping & Real Estate Development", "description": "Cash offers, fast closings on distressed and off-market homes. Full renovation and resale across Central New York.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Real Estate Investment", "areaServed": "Central New York", "url": "https://www.sundhm.com/services.html#flipping" } },
+    { "@type": "ListItem", "position": 5, "item": { "@type": "Service", "name": "Home Restoration & Real Estate Development", "description": "Cash offers, fast closings on distressed and off-market homes. Full renovation and resale across Central New York.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Real Estate Investment", "areaServed": "Central New York", "url": "https://www.sundhm.com/services.html#flipping" } },
     { "@type": "ListItem", "position": 6, "item": { "@type": "Service", "name": "Banquet & Catering", "description": "Wedding receptions, corporate events, private parties, and on-site catering at SUNdhm-managed venues.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Event Catering", "areaServed": "Central New York", "url": "https://www.sundhm.com/services.html#banquet" } },
     { "@type": "ListItem", "position": 7, "item": { "@type": "Service", "name": "Restoration Services — PuroClean of Syracuse North", "description": "24/7 water damage, fire damage, mold remediation, and biohazard cleanup. IICRC-certified technicians.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Property Restoration", "areaServed": "Central New York", "url": "https://www.sundhm.com/services.html#restoration" } },
     { "@type": "ListItem", "position": 8, "item": { "@type": "Service", "name": "Receivership & Special Assets", "description": "New York State approved, Part 36 listed receiver and property manager. Court-appointed receivership for distressed real estate.", "provider": { "@id": "https://www.sundhm.com/#organization" }, "serviceType": "Court-Appointed Receivership", "areaServed": "New York", "url": "https://www.sundhm.com/services.html#receivership" } },
@@ -470,7 +470,7 @@ HOME_BODY = '''
       </div>
       <div class="reveal">
         <p class="lead">With years of hands-on experience, SUNdhm has solidified its reputation as an innovator in developing, managing, and marketing economically viable hotel and real estate properties. We pair hands-on ownership with disciplined operations — guest-first service, sharp financial controls, and modern digital marketing — so every property performs.</p>
-        <p style="margin-top: 16px;">Our portfolio spans franchised and independent hotels, multi-family apartments, short-term rentals, banquet and catering venues, residential flips, and management contracts and receiverships for owners and lenders looking for accountable stewardship.</p>
+        <p style="margin-top: 16px;">Our portfolio spans franchised and independent hotels, multi-family apartments, short-term rentals, banquet and catering venues, home restorations, and management contracts and receiverships for owners and lenders looking for accountable stewardship.</p>
       </div>
     </div>
   </div>
@@ -501,7 +501,7 @@ HOME_BODY = '''
         <li><a href="./services.html#apartments"><span class="svc-bullets__name">Apartments &amp; Multi-Family</span><span class="svc-bullets__sub">Long-term rentals, leasing, maintenance</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
         <li><a href="./services.html#str"><span class="svc-bullets__name">Airbnb &amp; STR Operations</span><span class="svc-bullets__sub">Listing, dynamic pricing, guest support</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
         <li><a href="./services.html#property-management"><span class="svc-bullets__name">Third-Party Property Management</span><span class="svc-bullets__sub">Hotels, residential, commercial</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
-        <li><a href="./services.html#flipping"><span class="svc-bullets__name">House Flipping &amp; Development</span><span class="svc-bullets__sub">Cash offers, two-week closings</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+        <li><a href="./services.html#flipping"><span class="svc-bullets__name">Home Restoration &amp; Development</span><span class="svc-bullets__sub">Cash offers, two-week closings</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
         <li><a href="./services.html#banquet"><span class="svc-bullets__name">Banquet &amp; Catering</span><span class="svc-bullets__sub">Weddings, corporate, private events</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
         <li><a href="./services.html#restoration"><span class="svc-bullets__name">Restoration Services</span><span class="svc-bullets__sub">PuroClean of Syracuse North &mdash; water, fire, mold, biohazard</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
         <li><a href="./services.html#receivership"><span class="svc-bullets__name">Receivership &amp; Special Assets</span><span class="svc-bullets__sub">NY State approved receiver &middot; Part 36 listed</span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
@@ -550,7 +550,7 @@ SERVICES_BODY = '''
   <div class="container">
     <p class="eyebrow">What we do</p>
     <h1 class="serif">Services</h1>
-    <p class="lead" style="max-width: 720px; margin-top: 16px;">Hotel management, property management, short-term rentals, house flipping, banquet &amp; catering, restoration, and receivership — all under one roof. Based in Syracuse, NY and serving Central and Upstate New York. Tap any service to expand the details.</p>
+    <p class="lead" style="max-width: 720px; margin-top: 16px;">Hotel management, property management, short-term rentals, home restoration, banquet &amp; catering, damage restoration, and receivership — all under one roof. Based in Syracuse, NY and serving Central and Upstate New York. Tap any service to expand the details.</p>
   </div>
 </section>
 
@@ -679,10 +679,10 @@ SERVICES_BODY = '''
 
       <article class="svc-card reveal" id="flipping">
         <button class="svc-card__head" type="button" aria-expanded="false">
-          <div class="svc-card__media"><img src="./assets/images/service-flip.jpg" alt="House flipping and renovation — SUNdhm real estate" loading="lazy" /></div>
+          <div class="svc-card__media"><img src="./assets/images/service-flip.jpg" alt="Home restoration and renovation — SUNdhm real estate" loading="lazy" /></div>
           <div class="svc-card__intro">
             <p class="card__meta">Development</p>
-            <h3 class="card__title">House Flipping &amp; Development</h3>
+            <h3 class="card__title">Home Restoration &amp; Development</h3>
             <p class="card__desc">We buy homes — any condition, any size — and reposition them. Cash offers, fast closings.</p>
             <span class="svc-card__more"><span class="lbl-more">Learn more</span><span class="lbl-less">Show less</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg></span>
           </div>
@@ -873,7 +873,7 @@ SERVICES_BODY = '''
 
       <a class="case-card case-card--link reveal" href="./case-house-flip.html">
         <div class="case-card__num">05</div>
-        <p class="card__meta">House Flip</p>
+        <p class="card__meta">Home Restoration</p>
         <h3 class="case-card__title">Single-Family Residential — Upstate New York</h3>
         <p class="case-card__sub">3 bed &middot; 2.5 bath &middot; 0.80 acres</p>
         <p class="case-card__body">Distressed acquisition, full renovation, retail resale. $102.8K all-in to $229K sale &mdash; ~123% gross ROI on cost.</p>
@@ -1468,9 +1468,9 @@ CASE_MIXED_USE_BODY = CASE_HERO_TEMPLATE.format(
 </section>
 ''' + CASE_FOOTER
 
-# Structured case study — single-family house flip
+# Structured case study — single-family home restoration
 CASE_HOUSE_FLIP_BODY = CASE_HERO_TEMPLATE.format(
-    title="Single-Family House Flip",
+    title="Single-Family Home Restoration",
     lead="Acquired distressed, fully renovated, sold at retail. 3 bed / 2.5 bath on 0.80 acres. ~2.2× cost basis at sale."
 ) + '''
 <section class="section">
@@ -1518,7 +1518,7 @@ CASE_HOUSE_FLIP_BODY = CASE_HERO_TEMPLATE.format(
     </ul>
 
     <h2 class="serif case-detail__h2">Outcome</h2>
-    <p>Acquired, renovated, and sold at retail. Returned ~2.2&times; the all-in basis. Well above national flip ROI benchmarks (typically high-20s percent gross).</p>
+    <p>Acquired, renovated, and sold at retail. Returned ~2.2&times; the all-in basis. Well above national renovation ROI benchmarks (typically high-20s percent gross).</p>
 
     <h2 class="serif case-detail__h2">Relevance</h2>
     <p>Applicable to distressed single-family acquisitions in secondary markets where disciplined underwriting, fixed-scope renovation, and retail-grade finish drive outsized spreads at exit.</p>
@@ -1579,7 +1579,7 @@ CASE_HUB_BODY = '''
 
       <a class="case-card case-card--link reveal" href="./case-house-flip.html">
         <div class="case-card__num">05</div>
-        <p class="card__meta">House Flip</p>
+        <p class="card__meta">Home Restoration</p>
         <h3 class="case-card__title">Single-Family Residential — Upstate New York</h3>
         <p class="case-card__sub">3 bed &middot; 2.5 bath &middot; 0.80 acres</p>
         <p class="case-card__body">Distressed acquisition, full renovation, retail resale. $102.8K all-in to $229K sale &mdash; ~123% gross ROI on cost.</p>
@@ -1607,12 +1607,12 @@ CASE_HUB_BODY = '''
 # ============ WRITE PAGES ============
 write_page("index.html",
            "SUNdhm · Hotel Management, Property Management & Real Estate — Syracuse, NY",
-           "Syracuse-based hospitality and real estate operator. Hotel management, apartments and multi-family, Airbnb and short-term rentals, third-party property management, house flipping, banquet and catering, restoration (PuroClean of Syracuse North), and NY State approved, Part 36 listed receivership. Serving Central New York.",
+           "Syracuse-based hospitality and real estate operator. Hotel management, apartments and multi-family, Airbnb and short-term rentals, third-party property management, home restoration, banquet and catering, restoration (PuroClean of Syracuse North), and NY State approved, Part 36 listed receivership. Serving Central New York.",
            "/", HOME_BODY, hero_overlap=True, active="home")
 
 write_page("services.html",
            "Services · Hotel & Property Management, STR, Restoration, Receivership · SUNdhm",
-           "SUNdhm services in Syracuse and Central New York: hotel management, apartments and multi-family, Airbnb and short-term rental management, third-party property management, house flipping, banquet and catering, restoration (PuroClean of Syracuse North), receivership, and mortgage workout guidance.",
+           "SUNdhm services in Syracuse and Central New York: hotel management, apartments and multi-family, Airbnb and short-term rental management, third-party property management, home restoration, banquet and catering, restoration (PuroClean of Syracuse North), receivership, and mortgage workout guidance.",
            "/services.html", SERVICES_BODY, hero_overlap=False, active="services",
            extra_jsonld=SERVICES_JSONLD + "\n" + breadcrumb_jsonld([
                ("Home", "https://www.sundhm.com/"),
@@ -1640,7 +1640,7 @@ write_page("contact.html",
 # Case study sub-pages (linked from /services.html#case-studies)
 write_page("case-studies.html",
            "Case Studies · Hotel & Real Estate Engagements · SUNdhm",
-           "SUNdhm case studies across hotel management, lender-engaged oversight, third-party property management, pre-foreclosure resolution, mixed-use restoration, and house flipping in Upstate New York.",
+           "SUNdhm case studies across hotel management, lender-engaged oversight, third-party property management, pre-foreclosure resolution, mixed-use restoration, and home restoration in Upstate New York.",
            "/case-studies.html", CASE_HUB_BODY, hero_overlap=False, active="case-studies",
            extra_jsonld=breadcrumb_jsonld([
                ("Home", "https://www.sundhm.com/"),
@@ -1674,10 +1674,10 @@ write_page("case-mixed-use.html",
            extra_jsonld=breadcrumb_jsonld(_case_crumbs_base + [("Mixed-Use Restoration", "https://www.sundhm.com/case-mixed-use.html")]) + "\n" + case_study_jsonld("Abandoned Mixed-Use Commercial Restoration", "Operating takeover and restoration of a long-vacant mixed-use building. Stabilized run-rate inside 12 months.", "https://www.sundhm.com/case-mixed-use.html"))
 
 write_page("case-house-flip.html",
-           "Single-Family House Flip — Case Study · SUNdhm",
+           "Single-Family Home Restoration — Case Study · SUNdhm",
            "Distressed single-family acquisition, full renovation, and retail resale in Upstate New York — 3 bed, 2.5 bath, 0.80 acres. $49.5K purchase + $53.3K renovation → $229K sale, ~123% gross ROI on cost.",
            "/case-house-flip.html", CASE_HOUSE_FLIP_BODY, hero_overlap=False, active="case-studies",
-           extra_jsonld=breadcrumb_jsonld(_case_crumbs_base + [("House Flip", "https://www.sundhm.com/case-house-flip.html")]) + "\n" + case_study_jsonld("Single-Family House Flip", "Distressed acquisition, full renovation, retail resale. ~123% gross ROI on cost.", "https://www.sundhm.com/case-house-flip.html"))
+           extra_jsonld=breadcrumb_jsonld(_case_crumbs_base + [("Home Restoration", "https://www.sundhm.com/case-house-flip.html")]) + "\n" + case_study_jsonld("Single-Family Home Restoration", "Distressed acquisition, full renovation, retail resale. ~123% gross ROI on cost.", "https://www.sundhm.com/case-house-flip.html"))
 
 # ============ LEGAL PAGES ============
 # Reviewed and approved by counsel: May 9, 2026.
