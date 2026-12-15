@@ -147,14 +147,14 @@ RECEIVER_FAQS = [
 ]
 
 RECEIVER_BODY = hero(
-    "Court-Appointed Receivership &middot; Upstate New York",
+    "NYS Approved Receiver &middot; Part 36 Listed",
     "Court-appointed receiver for New York real estate.",
     "SUNdhm is a New York State approved receiver and property manager on the court&rsquo;s Part 36 list. We take control of distressed property of every kind, from a single-family home to a full-service hotel, for courts, lenders and their counsel in every Upstate New York county."
 ) + f'''
 <section class="section">
   <div class="container container--prose">
     <div class="case-detail__grid">
-      <div class="case-detail__meta-block"><p class="card__meta">Status</p><p class="case-detail__meta-val">Part 36 listed receiver</p></div>
+      <div class="case-detail__meta-block"><p class="card__meta">Status</p><p class="case-detail__meta-val">NYS approved &middot; Part 36 listed</p></div>
       <div class="case-detail__meta-block"><p class="card__meta">Coverage</p><p class="case-detail__meta-val">All 55 Upstate NY counties</p></div>
       <div class="case-detail__meta-block"><p class="card__meta">Asset types</p><p class="case-detail__meta-val">Every type, from homes to hotels</p></div>
       <div class="case-detail__meta-block"><p class="card__meta">Engaged by</p><p class="case-detail__meta-val">Courts, lenders, special servicers, counsel</p></div>
@@ -264,7 +264,7 @@ AGENT_BODY = hero(
     </ol>
 
     <h2 class="serif case-detail__h2">Why SUNdhm</h2>
-    <p>We are a New York State approved receiver ourselves, so we know what the court expects and what your accounting needs to show. We own and operate hotels, apartments and mixed-use buildings in Upstate New York, and we cover all 55 Upstate counties. See the <a href="./service-areas.html">full county list</a>.</p>
+    <p>We are a New York State approved, Part 36 listed receiver ourselves, so we know what the court expects and what your accounting needs to show. We own and operate hotels, apartments and mixed-use buildings in Upstate New York, and we cover all 55 Upstate counties. See the <a href="./service-areas.html">full county list</a>.</p>
   </div>
 </section>
 
