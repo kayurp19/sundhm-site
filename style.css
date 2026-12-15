@@ -421,7 +421,7 @@ h4 { font-size: clamp(18px, 1.6vw, 22px); }
 }
 .sd-header__inner {
   display: flex; align-items: center; justify-content: space-between;
-  gap: 24px; padding: 18px 0;
+  gap: 24px; padding: 18px 24px;
 }
 .sd-header__logo { display: flex; align-items: center; }
 .sd-header__logo img { display: block; height: 56px; width: auto; }
@@ -1578,7 +1578,7 @@ main[tabindex="-1"]:focus { outline: none; }
 .faq-item[open] summary::after { content: '–'; }
 .faq-item p { margin: 0 0 16px; color: #3a4658; line-height: 1.6; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.related-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+.related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
 .related-card { display: block; background: #fff; border: 1px solid rgba(27,58,107,.12); border-radius: 14px; padding: 20px 22px; text-decoration: none; transition: transform .15s, box-shadow .15s; }
 .related-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(18,39,73,.08); }
 .related-card__title { font-weight: 600; color: var(--navy-deep, #122749); margin: 6px 0 10px; }
@@ -1588,3 +1588,8 @@ main[tabindex="-1"]:focus { outline: none; }
 .section p a:not(.btn), .section li a:not(.btn) { color: var(--gold-text, #B56A00); font-weight: 600; }
 @media (max-width: 640px) { .county-list { grid-template-columns: 1fr 1fr; } }
 .county-block__sub { margin: -6px 0 12px; font-size: 13px; color: #6b7280; }
+
+/* Prose sections keep the page's left edge but a readable line length */
+.container--prose > * { max-width: 860px; }
+/* Two plain sections in a row: divider and less dead space */
+.section:not(.section--soft):not(.section--navy):not(.section--navy-deep) + .section:not(.section--soft):not(.section--navy):not(.section--navy-deep) { border-top: 1px solid rgba(27,58,107,.08); padding-top: clamp(48px, 6vw, 80px); }

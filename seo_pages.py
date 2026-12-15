@@ -149,14 +149,14 @@ RECEIVER_FAQS = [
 RECEIVER_BODY = hero(
     "Court-Appointed Receivership &middot; Upstate New York",
     "Court-appointed receiver for New York real estate.",
-    "SUNdhm is a New York State approved receiver and property manager on the court's Part 36 list. We take control of distressed property of every kind &mdash; from a single home to a full-service hotel, and the storefronts, apartments, retail and commercial buildings in between &mdash; for courts, lenders and their counsel across every Upstate New York county."
+    "SUNdhm is a New York State approved receiver and property manager on the court&rsquo;s Part 36 list. We take control of distressed property of every kind, from a single-family home to a full-service hotel, for courts, lenders and their counsel in every Upstate New York county."
 ) + f'''
 <section class="section">
-  <div class="container" style="max-width: 860px;">
+  <div class="container container--prose">
     <div class="case-detail__grid">
       <div class="case-detail__meta-block"><p class="card__meta">Status</p><p class="case-detail__meta-val">Part 36 listed receiver</p></div>
       <div class="case-detail__meta-block"><p class="card__meta">Coverage</p><p class="case-detail__meta-val">All 55 Upstate NY counties</p></div>
-      <div class="case-detail__meta-block"><p class="card__meta">Asset types</p><p class="case-detail__meta-val">Homes to hotels &mdash; residential, retail, mixed-use, commercial</p></div>
+      <div class="case-detail__meta-block"><p class="card__meta">Asset types</p><p class="case-detail__meta-val">Every type, from homes to hotels</p></div>
       <div class="case-detail__meta-block"><p class="card__meta">Engaged by</p><p class="case-detail__meta-val">Courts, lenders, special servicers, counsel</p></div>
     </div>
 
@@ -213,7 +213,7 @@ RECEIVER_BODY = hero(
 </section>
 
 <section class="section">
-  <div class="container" style="max-width: 860px;">
+  <div class="container container--prose">
     <p class="eyebrow">FAQ</p>
     <h2 class="serif" style="margin: 10px 0 20px;">Receivership questions.</h2>
     {faq_block(RECEIVER_FAQS)}
@@ -245,7 +245,7 @@ AGENT_BODY = hero(
     "You've been appointed receiver. Now someone has to run the building. SUNdhm serves as managing agent for receivers on hotels, apartments, mixed-use and commercial property across Upstate New York &mdash; with reporting built for court filings."
 ) + f'''
 <section class="section">
-  <div class="container" style="max-width: 860px;">
+  <div class="container container--prose">
     <h2 class="serif case-detail__h2">What we take off your desk</h2>
     <ul class="spec-list">
       <li><strong>Rent and revenue collection</strong> into the receivership account, including tenant notices and arrears tracking.</li>
@@ -269,7 +269,7 @@ AGENT_BODY = hero(
 </section>
 
 <section class="section section--soft">
-  <div class="container" style="max-width: 860px;">
+  <div class="container container--prose">
     <p class="eyebrow">FAQ</p>
     <h2 class="serif" style="margin: 10px 0 20px;">Managing agent questions.</h2>
     {faq_block(AGENT_FAQS)}
@@ -301,7 +301,7 @@ PM_BODY = hero(
     "Hotels, apartments, mixed-use and commercial property managed by an owner-operator. SUNdhm is based in Syracuse and manages for owners, lenders and receivers in every Upstate county."
 ) + f'''
 <section class="section">
-  <div class="container" style="max-width: 860px;">
+  <div class="container container--prose">
     <h2 class="serif case-detail__h2">What we manage</h2>
     <ul class="spec-list">
       <li><strong>Hotel management</strong> &mdash; branded and independent hotels: revenue management, OTA and channel strategy, franchise compliance, staffing, F&amp;B and maintenance.</li>
@@ -344,7 +344,7 @@ PM_BODY = hero(
 </section>
 
 <section class="section">
-  <div class="container" style="max-width: 860px;">
+  <div class="container container--prose">
     <p class="eyebrow">FAQ</p>
     <h2 class="serif" style="margin: 10px 0 20px;">Property management questions.</h2>
     {faq_block(PM_FAQS)}
