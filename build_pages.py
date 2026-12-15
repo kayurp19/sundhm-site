@@ -466,10 +466,10 @@ HOME_BODY = '''
     <div class="grid grid-2">
       <div class="reveal">
         <p class="eyebrow">About SUNdhm</p>
-        <h2 class="serif" style="margin-top: 16px;">A reputation built one property at a time.</h2>
+        <h2 class="serif" style="margin-top: 16px;">Professional service, one property at a time.</h2>
       </div>
       <div class="reveal">
-        <p class="lead">With years of hands-on experience, SUNdhm has solidified its reputation as an innovator in developing, managing, and marketing economically viable hotel and real estate properties. We pair hands-on ownership with disciplined operations — guest-first service, sharp financial controls, and modern digital marketing — so every property performs.</p>
+        <p class="lead">With years of hands-on experience, SUNdhm provides professional development, management, and marketing services for hotel and real estate properties. We pair hands-on ownership with disciplined operations — guest-first service, sharp financial controls, and modern digital marketing — so every property performs.</p>
         <p style="margin-top: 16px;">Our portfolio spans franchised and independent hotels, multi-family apartments, short-term rentals, banquet and catering venues, home restorations, and management contracts and receiverships for owners and lenders looking for accountable stewardship.</p>
       </div>
     </div>
