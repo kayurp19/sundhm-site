@@ -35,6 +35,37 @@ def county_grid(compact=False):
       </div>''')
     return '<div class="county-grid">\n' + "\n".join(blocks) + '\n    </div>'
 
+PROPERTY_TYPES = [
+    ("Residential", "Homes and apartments", [
+        "Single-family homes", "Two- to four-family houses", "Condos and townhomes", "Apartment buildings and complexes",
+        "Student and workforce housing", "Manufactured-home and mobile-home parks"]),
+    ("Hospitality", "Hotels and lodging", [
+        "Branded and franchised hotels", "Independent hotels and motels", "Extended-stay properties", "Inns and bed-and-breakfasts",
+        "Event venues and banquet halls"]),
+    ("Retail", "Storefronts and shopping", [
+        "Main Street storefronts", "Strip plazas and shopping centers", "Single-tenant retail buildings", "Restaurants and bars",
+        "Convenience and service retail"]),
+    ("Mixed-use", "Shops below, apartments above", [
+        "Ground-floor retail with apartments above", "Downtown mixed-use blocks", "Office over retail", "Live-work buildings"]),
+    ("Commercial", "Office, industrial and storage", [
+        "Office buildings", "Medical and professional offices", "Warehouses and light industrial", "Flex space",
+        "Self-storage facilities", "Auto service and car washes"]),
+    ("Special situations", "Vacant, unfinished or distressed", [
+        "Vacant or abandoned buildings", "Stalled or unfinished construction", "Code-violation and unsafe buildings",
+        "Vacant land and lots", "Parking lots and garages", "Properties in estate or partnership disputes"]),
+]
+
+def property_type_grid():
+    blocks = []
+    for label, title, items in PROPERTY_TYPES:
+        lis = "".join(f"<li>{i}</li>" for i in items)
+        blocks.append(f'''      <div class="county-block">
+        <p class="card__meta">{label}</p>
+        <h3 class="county-block__title">{title}</h3>
+        <ul class="spec-list" style="margin:0;">{lis}</ul>
+      </div>''')
+    return '<div class="county-grid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">\n' + "\n".join(blocks) + '\n    </div>'
+
 def hero(eyebrow, title, lead):
     return f'''
 <section class="page-hero">
@@ -106,7 +137,7 @@ RECEIVER_FAQS = [
     ("Which counties does SUNdhm cover as receiver?",
      "All 55 counties outside New York City and Long Island &mdash; the 3rd through 9th Judicial Districts, from Buffalo and Rochester to Syracuse, the Southern Tier, the North Country, the Capital Region and the Mid-Hudson Valley."),
     ("What property types do you take on?",
-     "Hotels and motels, multi-family apartments, mixed-use buildings, and commercial property. Hospitality is a specialty &mdash; we own and operate hotels ourselves."),
+     "Everything from a single-family home to a full-service hotel: houses and two- to four-family homes, condos, apartment buildings, hotels and motels, storefronts and retail plazas, restaurants, mixed-use buildings, offices, warehouses, self-storage, vacant buildings, unfinished construction and land. Hospitality is a specialty &mdash; we own and operate hotels ourselves."),
     ("How fast can you take possession after an order is signed?",
      "Once the order is signed and the bond or undertaking is filed, we move to secure the property, take over bank accounts and rent collection, and notify tenants, vendors and utilities right away."),
     ("Can SUNdhm serve as both receiver and managing agent?",
@@ -118,14 +149,14 @@ RECEIVER_FAQS = [
 RECEIVER_BODY = hero(
     "Court-Appointed Receivership &middot; Upstate New York",
     "Court-appointed receiver for New York real estate.",
-    "SUNdhm is a New York State approved receiver and property manager on the court's Part 36 list. We take control of distressed hotels, apartments, mixed-use and commercial property for courts, lenders and their counsel across every Upstate New York county."
+    "SUNdhm is a New York State approved receiver and property manager on the court's Part 36 list. We take control of distressed property of every kind &mdash; from a single home to a full-service hotel, and the storefronts, apartments, retail and commercial buildings in between &mdash; for courts, lenders and their counsel across every Upstate New York county."
 ) + f'''
 <section class="section">
   <div class="container" style="max-width: 860px;">
     <div class="case-detail__grid">
       <div class="case-detail__meta-block"><p class="card__meta">Status</p><p class="case-detail__meta-val">Part 36 listed receiver</p></div>
       <div class="case-detail__meta-block"><p class="card__meta">Coverage</p><p class="case-detail__meta-val">All 55 Upstate NY counties</p></div>
-      <div class="case-detail__meta-block"><p class="card__meta">Asset types</p><p class="case-detail__meta-val">Hotel, multi-family, mixed-use, commercial</p></div>
+      <div class="case-detail__meta-block"><p class="card__meta">Asset types</p><p class="case-detail__meta-val">Homes to hotels &mdash; residential, retail, mixed-use, commercial</p></div>
       <div class="case-detail__meta-block"><p class="card__meta">Engaged by</p><p class="case-detail__meta-val">Courts, lenders, special servicers, counsel</p></div>
     </div>
 
@@ -149,6 +180,8 @@ RECEIVER_BODY = hero(
     <h2 class="serif case-detail__h2">Typical engagements</h2>
     <ul class="spec-list">
       <li>Rent receiver in a commercial or multi-family mortgage foreclosure</li>
+      <li>Receiver for a single-family home or two- to four-family house in foreclosure</li>
+      <li>Retail plaza or storefront receivership with tenants in place</li>
       <li>Hotel receivership with a franchise in default or a PIP outstanding</li>
       <li>Code-enforcement or building-condition receiverships</li>
       <li>Partnership or ownership disputes where the asset needs a neutral operator</li>
@@ -158,6 +191,17 @@ RECEIVER_BODY = hero(
 </section>
 
 <section class="section section--soft">
+  <div class="container">
+    <div style="max-width: 760px; margin-bottom: 28px;">
+      <p class="eyebrow">Property types</p>
+      <h2 class="serif" style="margin-top: 10px;">From a home to a hotel, and everything in between.</h2>
+      <p class="lead" style="margin-top: 12px;">We accept receivership appointments on residential, hospitality, retail, mixed-use, commercial and special-situation property. If the property type is not listed, send us the details and we will tell you quickly whether we can take it.</p>
+    </div>
+    {property_type_grid()}
+  </div>
+</section>
+
+<section class="section">
   <div class="container">
     <div style="max-width: 760px; margin-bottom: 28px;">
       <p class="eyebrow">Coverage</p>
@@ -406,11 +450,11 @@ _home = ("Home", "https://www.sundhm.com/")
 
 write_page("receivership-new-york.html",
            "Court-Appointed Receiver in New York · Part 36 Listed · SUNdhm",
-           "New York State approved, Part 36 listed receiver for hotels, apartments, mixed-use and commercial property. Serving courts, lenders and counsel in all 55 Upstate NY counties.",
+           "New York State approved, Part 36 listed receiver for homes, apartments, hotels, storefronts, retail, mixed-use and commercial property. Serving courts, lenders and counsel in all 55 Upstate NY counties.",
            "/receivership-new-york.html", RECEIVER_BODY, active="receivership",
            extra_jsonld=breadcrumb_jsonld([_home, ("Receivership", "https://www.sundhm.com/receivership-new-york.html")])
              + "\n" + service_jsonld("Court-Appointed Receivership — New York", "Court-Appointed Receivership",
-                                     "Part 36 listed receiver for distressed hotels, multi-family, mixed-use and commercial real estate in Upstate New York.",
+                                     "Part 36 listed receiver for distressed homes, multi-family, hotels, retail, mixed-use and commercial real estate in Upstate New York.",
                                      "https://www.sundhm.com/receivership-new-york.html")
              + "\n" + faq_jsonld(RECEIVER_FAQS))
 
